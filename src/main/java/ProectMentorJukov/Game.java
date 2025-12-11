@@ -1,7 +1,5 @@
 package ProectMentorJukov;
 
-import java.io.InputStream;
-import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Game {
@@ -18,8 +16,9 @@ public class Game {
             if (number == 1) {
                 System.out.println("Игра началась! \n" +
                         "Вам нужно отгадать загаданное слово.");
-                Guess.gameResultGuess(RandomWord.getWord());
-                continue;
+                Guess guess = new Guess();
+                RandomWord randomWord = new RandomWord();
+                guess.gameResultGuess(randomWord.getWord());
             } else if (number == 2) {
                 System.out.println("До скорой встречи!");
                 break;

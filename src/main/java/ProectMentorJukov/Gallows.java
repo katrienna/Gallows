@@ -2,7 +2,7 @@ package ProectMentorJukov;
 
 public class Gallows {
 
-    public static void getGallows( int count) {
+    public void getGallows( int count) {
         switch (count) {
             case 10:
                 System.out.println("\n\n\n\n\n\n|__");

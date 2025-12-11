@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 public class Guess {
 
-    public static void gameResultGuess(String word) {
+    public void gameResultGuess(String word) {
         char[] lettersWord = word.toCharArray();
         ArrayList<Character> lettersUsed = new ArrayList<>(); // использованные буквы
         ArrayList<Character> lettersGuessed = new ArrayList<>(10); // зашифрованное слово
@@ -25,7 +25,8 @@ public class Guess {
             }
 
             //виселица
-            Gallows.getGallows(count);
+            Gallows gallows = new Gallows();
+            gallows.getGallows(count);
 
             System.out.println("\nВозможно ошибиться " + count + " раз");
             System.out.println("Буквы,которые использованы: ");

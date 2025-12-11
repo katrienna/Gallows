@@ -8,9 +8,9 @@ import java.util.Random;
 
 public class RandomWord {
 
-    private static String PATH = "D:\\MentorJukov\\Gallows\\src\\main\\resources\\slova.txt";
+    private String PATH = "D:\\MentorJukov\\Gallows\\src\\main\\resources\\slova.txt";
 
-    private static ArrayList<String> read() {
+    private ArrayList<String> read() {
         ArrayList<String> words = new ArrayList<>(3500);
         try (BufferedReader reader = new BufferedReader(new FileReader(PATH))) {
             String line;
@@ -23,13 +23,14 @@ public class RandomWord {
         return words;
     }
 
-    private static String getRandomWord(ArrayList<String> words) {
+    private String getRandomWord(ArrayList<String> words) {
         Random random = new Random();
-        int pos = random.nextInt(words.size() -1);
-        return words.get(pos);
+        int position = random.nextInt(words.size() -1);
+        return words.get(position);
     }
 
-    public static String getWord () {
-        return RandomWord.getRandomWord(RandomWord.read());
+    public  String getWord () {
+        RandomWord randomWord = new RandomWord();
+        return randomWord.getRandomWord(randomWord.read());
     }
 }
